@@ -753,5 +753,31 @@
     "status": "Shortlisted",
     "added": "2026-11-24",
     "applied": ""
+  },
+  {
+    "source": "ashby",
+    "company": "Ramp",
+    "title": "Customer Experience Associate | New Grad",
+    "url": "https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936",
+    "locations": [
+      "New York, NY (HQ)",
+      "San Francisco, CA",
+      "Remote (US)",
+      "Remote"
+    ],
+    "deadline": "",
+    "posted": "2026-11-06",
+    "score": 9.5,
+    "reasons": [
+      "infrastructure",
+      "platform"
+    ],
+    "key": "f2d6b9b4c63862fd",
+    "location_text": "New York, NY (HQ) / San Francisco, CA / Remote (US) / Remote",
+    "cv_note": "base CV (tailoring failed: HTTPError)",
+    "cv": "2026-12-17_Ramp_Customer_Experience_Associate_New_Grad.pdf",
+    "status": "Shortlisted",
+    "added": "2026-12-17",
+    "applied": ""
   }
 ]
