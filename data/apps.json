@@ -779,5 +779,55 @@
     "status": "Shortlisted",
     "added": "2026-12-17",
     "applied": ""
+  },
+  {
+    "source": "greenhouse",
+    "company": "MongoDB",
+    "title": "2027 - Legal Intern, Dublin",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+    "locations": [
+      "Dublin"
+    ],
+    "deadline": "",
+    "posted": "2026-12-17",
+    "score": 11.5,
+    "reasons": [
+      "platform",
+      "networking",
+      "cloud"
+    ],
+    "key": "84dab319078f3ed8",
+    "location_text": "Dublin",
+    "cv_note": "base CV (tailoring failed: HTTPError)",
+    "cv": "2026-12-18_MongoDB_2027_Legal_Intern_Dublin.pdf",
+    "status": "Shortlisted",
+    "added": "2026-12-18",
+    "applied": ""
+  },
+  {
+    "source": "ashby",
+    "company": "Ramp",
+    "title": "Sales Development Representative | New Grad",
+    "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+    "locations": [
+      "New York, NY (HQ)",
+      "San Francisco, CA",
+      "Remote (US)",
+      "Miami, FL",
+      "Remote"
+    ],
+    "deadline": "",
+    "posted": "2026-12-16",
+    "score": 5.0,
+    "reasons": [
+      "infrastructure"
+    ],
+    "key": "43bedc0053d79a28",
+    "location_text": "New York, NY (HQ) / San Francisco, CA / Remote (US) / Miami, FL / Remote",
+    "cv_note": "base CV (tailoring failed: HTTPError)",
+    "cv": "2026-12-18_Ramp_Sales_Development_Representative_New_Gra.pdf",
+    "status": "Shortlisted",
+    "added": "2026-12-18",
+    "applied": ""
   }
 ]
