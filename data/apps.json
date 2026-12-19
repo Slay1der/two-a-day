@@ -829,5 +829,29 @@
     "status": "Shortlisted",
     "added": "2026-12-18",
     "applied": ""
+  },
+  {
+    "source": "lever",
+    "company": "Palantir",
+    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+    "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+    "locations": [
+      "Warsaw, Poland"
+    ],
+    "deadline": "",
+    "posted": "",
+    "score": 9.0,
+    "reasons": [
+      "infrastructure",
+      "cloud",
+      "python"
+    ],
+    "key": "eb08c6f75609edda",
+    "location_text": "Warsaw, Poland",
+    "cv_note": "base CV (tailoring failed: HTTPError)",
+    "cv": "2026-12-19_Palantir_Forward_Deployed_Software_Engineer_New_G.pdf",
+    "status": "Shortlisted",
+    "added": "2026-12-19",
+    "applied": ""
   }
 ]
